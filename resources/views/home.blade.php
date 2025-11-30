@@ -1,24 +1,8 @@
-<!DOCTYPE html>
-<html>
-<head>
-    <title>Home Page</title>
-</head>
-<body>
+@extends('layouts.app')
 
-    <h1>Halaman Home</h1>
+@section('title', 'Home')
 
-    <ul>
-        <li><a href="{{ route('profile') }}">Ke Halaman Profile</a></li>
-
-        <li>
-            <a href="{{ route('produk.detail', 'Laptop') }}">
-                Produk: Laptop
-            </a>
-        </li>
-
-        <li><a href="{{ route('admin.dashboard') }}">Admin Dashboard</a></li>
-        <li><a href="{{ route('admin.laporan') }}">Admin Laporan</a></li>
-    </ul>
-
-</body>
-</html>
+@section('content')
+    <h1>Selamat Datang di Halaman Home</h1>
+    <p>Ini adalah halaman utama aplikasi Laravel Anda.</p>
+@endsection
